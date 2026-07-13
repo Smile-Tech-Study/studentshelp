@@ -13,7 +13,7 @@ order: 1
 
 -  🧑‍🎓[ Профиль](./odin/Profil/_index)
 
-   -  [Организация](./odin/Profil/organizaciya)
+   -  [Организация](./odin/organizaciya)
 
 -  [📚 Библиотека](./odin/biblioteka/_index)
 
